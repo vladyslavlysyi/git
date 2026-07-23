@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pygit"
+version = "1.0.0"
+authors = [
+  { name="Vlad", email="vlad@example.com" },
+]
+description = "A lightweight, zero-dependency Git implementation in pure Python."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["pygit*"]
+exclude = ["test_*"]
+
+[project.scripts]
+pygit = "pygit.cli:main"
